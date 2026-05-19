@@ -14,6 +14,18 @@ The interface is built around the **Tonnetz** — a two-dimensional lattice wher
 
 ---
 
+## Demo
+
+Check out the live demo here! [https://microtonal-webapp.vercel.app/](https://microtonal-webapp.vercel.app/)
+
+---
+
+## Inspiration
+
+[JimK's Blog - Independent Science](https://interdependentscience.blogspot.com/)
+
+---
+
 ## Features
 
 ### EDO Selector
