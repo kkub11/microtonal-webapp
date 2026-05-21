@@ -158,7 +158,7 @@ Lower values = simpler, more consonant; higher values = more complex or dissonan
 
 ## Tech Stack
 
-- **Vite 5** — build tooling
+- **Vite 5** — build toooling
 - **React 18** — UI
 - **TypeScript 5** — type safety
 - **Tailwind CSS v4** — styling
